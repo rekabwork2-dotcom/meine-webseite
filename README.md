@@ -2,7 +2,7 @@
 
 Eine moderne, responsive Webseite für einen Gastronomiebetrieb mit digitaler Speisekarte und Bestellübersicht.
 
-🔗 **Live-Vorschau:** https://github.io
+🔗 **Live-Vorschau:** https://rekabwork2-dotcom.github.io/meine-webseite/
 
 ## Funktionen
 - **Mehrsprachigkeit:** Umschaltbar zwischen Deutsch (DE), Türkisch (TR) und Arabisch (AR)
